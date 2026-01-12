@@ -1,0 +1,152 @@
+* {
+    margin: 0px;
+}
+
+body {
+    background-color: rgb(21, 18, 34);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main {
+    display: flex;
+    flex-direction:column;
+    align-items:center;
+    flex: 1;
+    width: 90%;
+    align-self: center;
+    justify-content: space-between;
+    background-image: linear-gradient(to right, rgba(21, 18, 34, 1), rgba(173, 51, 19, 1), rgba(21, 18, 34, 1));
+}
+
+.separateur {
+    width:50%;
+    margin-top:8%;
+    margin-bottom:8%;
+}
+
+.center {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#cat1 {
+
+    display: flex;
+    flex-direction: row;
+    width: 45%;
+    height: fit-content;
+    padding: 1% 0 1% 0;
+    margin: 4% 0 4% 0;
+    background-image:
+        linear-gradient(to bottom, rgba(71, 71, 45, 0.5), rgba(255, 16, 16, 0.5)),
+        url("../assets/guitare.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius:40px;
+    align-items: center;
+    transition: 0.5s;
+}
+
+#cat1:hover {
+    width: 50%;
+    height: 25%;
+}
+
+#cat2 {
+    display: flex;
+    flex-direction: row;
+    width: 45%;
+    height: fit-content;
+    padding: 1% 0 1% 0;
+    margin: 4% 0 4% 0;
+    background-image:
+        linear-gradient(to bottom, rgba(255, 255, 0, 0.5), rgba(0, 0, 255, 0.5)),
+        url("../assets/synthe.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius:40px;
+    align-items: center;
+    transition: 0.5s;
+}
+
+#cat2:hover {
+    width: 50%;
+    height: 25%;
+}
+
+#cat3 {
+    display: flex;
+    flex-direction: row;
+    width: 45%;
+    height: fit-content;
+    padding: 1% 0 1% 0;
+    margin: 4% 0 4% 0;
+    background-image:
+        linear-gradient(to bottom, rgba(209, 209, 207, 0.5), rgba(84, 84, 88, 0.5)),
+        url("../assets/micro.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius:40px;
+    align-items: center;
+    transition: 0.5s;
+}
+
+#cat3:hover {
+    width: 50%;
+    height: 25%;
+}
+
+#cat4 {
+    display: flex;
+    flex-direction: row;
+    width: 45%;
+    height: fit-content;
+    padding: 1% 0 1% 0;
+    margin: 4% 0 4% 0;
+    background-image:
+        linear-gradient(to bottom, rgba(8, 172, 35, 0.5), rgba(64, 95, 43, 0.5)),
+        url("../assets/bodhran.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius:40px;
+    align-items: center;
+    transition: 0.5s;
+}
+
+#cat4:hover {
+    width: 50%;
+    height: 25%;
+}
+
+.listen {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 2% 2% 2% 2%;
+    height: 40%;
+    width: 100%;
+    justify-content: space-around;
+    text-decoration: none;
+}
+
+.name_cat {
+    font-family: Impact;
+    color: black;
+    font-size: 250%;
+    font-weight: bold;
+    padding:0 2% 2% 2%; 
+}
+
+.play-img {
+    width: 15%;
+}
+

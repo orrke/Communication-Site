@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="35"
+   height="40.08564"
+   viewBox="0 0 35 40.08564"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch4">
+      <stop
+         style="stop-color:#ff7900;stop-opacity:1;"
+         offset="0"
+         id="stop4" />
+    </linearGradient>
+  </defs>
+  <g
+     id="layer1">
+    <rect
+       style="fill:#cf6200;fill-opacity:1;fill-rule:nonzero;stroke-width:0.291328;stroke-dasharray:none"
+       id="rect1"
+       width="15"
+       height="40"
+       x="20"
+       y="0"
+       ry="3.2388668" />
+    <rect
+       style="fill:#ea6f00;fill-opacity:1;fill-rule:nonzero;stroke-width:0.264344;stroke-dasharray:none"
+       id="rect1-2"
+       width="11"
+       height="36"
+       x="22"
+       y="2"
+       ry="3.0769234" />
+    <rect
+       style="fill:#cf6200;fill-opacity:1;fill-rule:nonzero;stroke-width:0.291328;stroke-dasharray:none"
+       id="rect1-7"
+       width="15"
+       height="40"
+       x="0"
+       y="0.08564014"
+       ry="3.2388668" />
+    <rect
+       style="fill:#ea6f00;fill-opacity:1;fill-rule:nonzero;stroke-width:0.264344;stroke-dasharray:none"
+       id="rect1-2-0"
+       width="11"
+       height="36"
+       x="2"
+       y="2"
+       ry="3.0769234" />
+  </g>
+</svg>

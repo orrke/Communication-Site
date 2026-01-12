@@ -1,0 +1,138 @@
+header {
+    height: 105px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 1000;
+    background-color: rgba(0, 0, 21, 0.877);
+}
+
+.header-main {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+.Logo-header {
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+/* PLAYER */
+.player {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(0, 0, 21, 0.877);
+    justify-content: space-between;
+}
+
+.controls {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    align-items: center;
+}
+
+.controls > button {
+    height: 75px;
+    width: 75px;
+    margin-left: 5px;
+    margin-right: 5px;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.controls > button:hover {
+    cursor: pointer;
+}
+
+.controls > button > img {
+    height: 100%;
+    width: 100%;
+}
+
+.logo-img {
+    height: 80px;
+    margin-left: 5px;
+}
+
+.songinfo {
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+}
+
+.songtext {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    margin-right: 15px;
+}
+
+.placeholder {
+    color: #fb8b24;
+    margin-left: 10px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.songname {
+    color: #e36414;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.artist {
+    color: #e36414;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.songname:hover {
+    cursor: pointer;
+    color: #fb8b24;
+}
+
+.songart {
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.songart > * {
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid rgb(0, 238, 255);
+}
+
+#progress-bar {
+    width: 100%;
+    height: 5px;
+    background-color: #5f0f0f;
+}
+
+#progress-bar-fill {
+    height: 5px;
+    width: 0%;
+    margin-left: 0px;
+    background-color: #ff000d;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+}
+
+/* jsp */
+.header-position {
+    background-color: black;
+    padding-top: 0px;
+    height: 100px;
+}

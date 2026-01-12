@@ -1,0 +1,131 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico">
+    <title>GlobalBeats</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="/src/css/main.css">
+    <link rel="stylesheet" href="/src/css/header.css">
+    <link rel="stylesheet" href="/src/css/footer.css">
+    <link rel="stylesheet" href="/src/css/map.css">
+    <!-- leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""/>
+    <!-- scripts -->
+    <script src="/src/scripts/main.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""></script>
+    <script src="https://sdk.scdn.co/spotify-player.js"></script>
+    <script src="/src/scripts/player.js"></script>
+    <!-- icons -->
+
+    <!-- leaflet - la bibliothèque qu'on utilise pour la carte-->
+        <!-- css -->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""/>
+        <!-- script -->
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin=""></script>
+</head>
+<body>
+    <!--Pour que les liens vers les parties du site (https://lien.com#partie) ne fassent pas un saut brusque, mais un scroll vers la partie-->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <header>
+        <div class="header-main">
+            <!-- fait toute la largeur du header en fait -->
+            <div id="player" class="player">
+                <div class="Logo-header">
+                    <a class="logo-button" href="#">
+                        <img src="/src/assets/LogoDarkLarge.png" alt="Logo" class="logo-img">
+                    </a>
+                </div>
+
+                <div class="controls">
+                    <button class="prev" id="prevbutton">
+                        <img src="/src/assets/skip_previous_24dp_F24822_FILL0_wght400_GRAD0_opsz24.svg" class="prev-svg">
+                    </button>
+                    <button class="playpause" id="ppbutton">
+                        <img src="/src/assets/play_arrow_24dp_F24822_FILL0_wght400_GRAD0_opsz24.svg" class="playpause-svg" id="ppsvg">
+                    </button>
+                    <button class="next" id="nextbutton">
+                        <img src="/src/assets/skip_next_24dp_F24822_FILL0_wght400_GRAD0_opsz24.svg" class="next-svg">
+                    </button>
+                </div>
+
+                <div class="songinfo">
+                    <div class="songtext">
+                        <span class="placeholder" id="tokentext">Not ready to play...</span>
+                        <span class="songname" id="songname">-</span>
+                        <span class="artist" id="artist">-</span>
+                    </div>
+                    <div class="songart">
+                        <img src="assets/musicNote.png", id="songart">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="progress-bar" id="progress-bar">
+            <div class="progress-bar-fill" id="progress-bar-fill"></div>
+        </div>
+    </header>
+
+    <div class="header-position" id="top">
+        <!-- placeholder fait pour combler l'espace ou le header est censé être en haut de la page, histoire de pas avoir du contenu bloqué -->
+    </div>
+
+    <!-- contenu -->
+     <div class="main">
+        <div id="map">
+            
+        </div>
+        <script src="/src/scripts/map.js"></script> <!-- après la div de la map parce que c'est comme ça que ça marche -->
+    </div> 
+
+    <footer id="footer" class="footer">
+        <div class="footer-container">
+    
+            <!-- Navigation -->
+            <div class="footer-column">
+                <h3>NAVIGATION RAPIDE</h3>
+                <ul>
+                    <li><a class="region-button" href="/src/index.html#map">[vers map]</a></li>
+                    <li><a class="region-button" href="/src/index.html">[vers playlists]</a></li>
+                </ul>
+            </div>
+    
+            <!-- Contact Information -->
+            <div class="footer-column">
+                <h3>CONTACTS</h3>
+                <ul>
+                    <li>Email : GlobalBeats@gmail.com</li>
+                    <li>Téléphone : +33 1 23 45 67 89</li>
+                    <li>Adresse : 1 avenue des vagues, 75000 Paris, France</li>
+                </ul>
+            </div>
+    
+            <!-- Social Media Links -->
+            <div class="footer-column">
+                <h3>NOUS SUIVRE</h3>
+                <div class="social-icons">
+                    <a href="#"><img src="assets/logo_instagram.png" alt="Instagram"></a>
+                    <a href="#"><img src="assets/logo_deezer.png" alt="Deezers"></a>
+                    <a href="#"><img src="assets/logo_spotify.png" alt="Spotify"></a>
+                    <a href="#"><img src="assets/logo_apple.png" alt="Apple Music"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Global Beats est une filiale de Techno Chantier.</p>
+            <p>&copy; 2024 Techno Chantier. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
